@@ -63,7 +63,7 @@
 #define LAMPEA_PIN   2
 #define LAMPEB_PIN   3
 
-#define LEDPWM       50
+
 
 #define SNIFFPORT    PORTA 
 #define SNIFFDDR     DDRA
@@ -100,7 +100,7 @@
 #define FUNKTIONBIT  4
 #define RUNBIT         5  // Lok hat speed
 #define RICHTUNGBIT  6
-#define CHANGEBIT      7  
+//#define CHANGEBIT      7  
 
 //#define STARTDELAY 100
 
