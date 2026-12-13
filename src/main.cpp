@@ -352,12 +352,7 @@ ISR(EXT_INT0_vect)
       INT0status |= (1<<INT0_WAIT); // delay, um Wert des Eingangs zum richtigen Zeitpunkt zu messen
       
       INT0status |= (1<<INT0_PAKET_A); // erstes Paket lesen
-      //OSZIPORT &= ~(1<<PAKETA); 
-      //TESTPORT &= ~(1<<TEST2);
-      
-      //     OSZIBLO;
-      
-      
+ 
       pausecounter = 0; // pausen detektieren, reset fuer jedes HI
       abstandcounter = 0;// zweites Paket detektieren, 
       
@@ -378,15 +373,14 @@ ISR(EXT_INT0_vect)
       //     OSZIALO;
    }
    //OSZIAHI;
-}
+} // ISR(EXT_INT0_vect)
 
 
 
 // MARK: ISR Timer0
 ISR(TIM0_COMPA_vect) // Schaltet Impuls an MOTORB_PIN LO wenn speed
 {
-   //OSZIATOG;
-   //return;
+ 
    if (speed)
    {
       motorPWM++;
